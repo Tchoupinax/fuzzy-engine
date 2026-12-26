@@ -1,4 +1,4 @@
-FROM node:26.15.0-alpine AS builder
+FROM node:26.15.1-alpine AS builder
 
 RUN  apk add --no-cache --virtual .gyp git
 
@@ -15,7 +15,7 @@ RUN npm run build
 #########################################################
 #########################################################
 
-FROM node:26.15.0-alpine
+FROM node:26.15.1-alpine
 
 WORKDIR /app
 
